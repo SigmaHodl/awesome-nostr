@@ -771,6 +771,7 @@ Websites with lists of relays and their performance/health:
 - [Nostr-Check.com](https://nostr-check.com) - A free NIP-05 ID registration service.
 - [NostrAddress.com](https://nostraddress.com) - Free and Paid Nostr Address (NIP-05) identifier service with premium relay and vanity domains.
 - [nostrcheck.me](https://nostrcheck.me/) - A free NIP-05 ID (nostr address) registration service, lightning redirection and media uploads.
+- [Nostri](https://nostri.me) - you@nostri.me - Your friendly verified Nostr identity. Free, Anonymous, Private, Secure. Powered by Nostr.
 - [Nostrich House](https://nostrich.house) - Paid NIP-05 service with nostr bot interface. Buy your nostr address with DM to nostrich@nostrich.house for 1 sat/hour, anonymous, immediate.
 - [nostrich.love](https://uselessshit.co/nostr/nip-05/) - A Nostr Address registration service.
 - [nostrplebs](https://nostrplebs.com) - The oldest and original Nostr address registration and identity management service.
